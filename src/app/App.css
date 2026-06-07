@@ -1,0 +1,17 @@
+body {
+  margin: 0;
+  min-height: 100vh;
+  background: #f3f1ec;
+  font-family: "IBM Plex Sans", sans-serif;
+}
+
+#root {
+  min-height: 100vh;
+}
+
+.page {
+  min-height: 100vh;
+  display: flex;
+  justify-content: center;
+  align-items: center;
+}
